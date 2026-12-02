@@ -1,0 +1,12 @@
+
+# Build directories and generated files
+/build/
+/build-*/
+**/build/
+**/build-*/
+CMakeFiles/
+CMakeCache.txt
+
+# Python cache
+__pycache__/
+*.py[cod]
